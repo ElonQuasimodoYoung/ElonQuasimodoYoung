@@ -16,19 +16,6 @@ I work on AI-driven software, BIM platforms and digital twins. I studied compute
 <img src="assets/widget-agent.svg" width="416" alt="Animated diagram of how an agent works: read the goal, find facts, use tools, check, answer">
 </p>
 
-### Project: TfNSW BIM Object Library
-
-A web platform that helps Transport for NSW teams manage the full lifecycle of BIM objects, from IFC processing to sign-off, tasks and issue reports.
-
-<a href="https://elonquasimodoyoung.github.io/#project"><img src="assets/bim-library.jpg" width="100%" alt="Title frame of the project film: a 3D traffic signal beside the name TfNSW BIM Object Library"></a>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/widget-flow-phone.svg">
-  <img src="assets/widget-flow.svg" width="100%" alt="Animated steps: upload the model, split into objects, attach the data, review in 3D, compare versions">
-</picture>
-
-[Watch the film and explore the 3D tour](https://elonquasimodoyoung.github.io/#project)
-
 ### Skills
 
 **Frontend**
